@@ -1,0 +1,8 @@
+{
+  "name": "Pool NFT #1",
+  "description": "My first NFT",
+  "image": "ipfs://bafybeihkkbmc7c3oua7idbxmy5rnqjzxt3zjay4glaxtowcoc45qhnoaty/avatar.png",
+  "attributes": [
+    { "trait_type": "Rarity", "value": "Common" }
+  ]
+}
