@@ -29,15 +29,3 @@ function setUp () public {
     }
 }
 
-/*
-contract PoolToken is ERC20Permit, Ownable {
-    event TokensMinted(address indexed to, uint256 amount);
-
-contract SmartContractTest is Test { // parenthèse mère
-
-    SmartContract tst; // on crée la variable
-
-    function setUp() public {
-        tst = new SmartContract(); // on cree un nouveau contrat
-    }
-*/
